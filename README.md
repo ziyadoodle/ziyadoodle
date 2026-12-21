@@ -4,7 +4,6 @@
 
 
 <div style="padding=0, margin=0">
-
   
   <img  src="https://raw.githubusercontent.com/ziyadoodle/ziyadoodle/refs/heads/main/formidable_dark.jpeg" alt="" width="1000" align="center" />
   
