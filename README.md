@@ -1,6 +1,6 @@
 # Hi there!, I'm 𝐙𝐢𝐲𝐚𝐝 👋˚₊‧⁺⋆
 
-### yooo sup! I love coding random projects for fun. <br /> <br /> <br />
+### yooo sup! I love coding random projects for fun. <br /> <br />
 
 
 <div style="padding=0, margin=0">
